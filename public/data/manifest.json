@@ -2,7 +2,7 @@
   "source": "CAMS global atmospheric composition forecasts",
   "dataset_id": "cams-global-atmospheric-composition-forecasts",
   "run": "2027-01-01T12:00Z",
-  "generated_at": "2027-01-01T23:17:21.939024Z",
+  "generated_at": "2027-01-02T04:57:23.823727Z",
   "attribution": "Generated using Copernicus Atmosphere Monitoring Service information 2027",
   "licence": "CC-BY 4.0 (Licence to use Copernicus Products)",
   "uv_index_factor": 40,
